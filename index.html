@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SWYN</title>
+  <meta name="description" content="" />
+  <link rel="icon" type="image/png" href="./logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./index.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SECTION 1 — NAVIGATION (sticky)
+       ═══════════════════════════════════════════════════════════ -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">
+        <img src="./logo.png" alt="SWYN Logo" class="nav__logo-img" />
+        SWYN
+      </a>
+      <div class="nav__links" id="navLinks">
+        <a href="#what-we-do" class="nav__link">What we do</a>
+        <a href="#our-experts" class="nav__link">Our experts</a>
+        <a href="#how-it-works" class="nav__link">How it works</a>
+      </div>
+      <a href="#hire" class="nav__cta">Hire an expert</a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SECTION 2 — HERO
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="./hero-bg.png" alt="" class="hero__bg-img" />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content">
+      <span class="eyebrow">Fractional CXO &amp; Expert Advisory — India</span>
+      <h1 class="hero__headline">
+        Deploy the minds<br />that built the giants.
+      </h1>
+      <p class="hero__subline">
+        Access India’s most seasoned C-Suite leaders on a fractional, project-based model. We provide the strategic depth of a 20-year veteran without the full-time commitment.
+      </p>
+      <div class="hero__ctas">
+        <a href="#hire" class="btn btn--primary">Tell us what you need</a>
+        <a href="#join" class="btn btn--ghost">Join as an expert</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SECTION 4 — THE PROBLEM
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="section section--white" id="what-we-do">
+    <div class="container">
+      <div class="section__header fade-in">
+        <span class="eyebrow eyebrow--dark">HOW WE WORK</span>
+        <h2 class="section__headline section__headline--dark">
+          Elite leadership,<br>without the overhead.
+        </h2>
+      </div>
+      <div class="section__body fade-in">
+        <p class="section__text section__text--dark">
+          We believe great companies are built by great people, but you don't always need them on your payroll 40 hours a week. We deploy India’s most seasoned executives into your boardroom for specific, high-impact mandates. It is the smartest way to get Tier-1 leadership into your company without the friction of a traditional hire.
+        </p>
+      </div>
+      <div class="stats fade-in">
+        <div class="stat">
+          <span class="stat__number">20+</span>
+          <span class="stat__label">years experience, minimum</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number">4</span>
+          <span class="stat__label">functions covered</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number">Weeks</span>
+          <span class="stat__label">not months — to deploy</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SECTION 2 — DISCIPLINES ACCORDION (React)
+       ═══════════════════════════════════════════════════════════ -->
+  <div id="disciplines-root"></div>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SECTION 2.5 — BUILT IN THE BOARDROOMS OF
+       ═══════════════════════════════════════════════════════════ -->
+  <div id="carousel-root"></div>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SECTION 3 — THE PROCESS (React Component)
+       ═══════════════════════════════════════════════════════════ -->
+  <div id="process-root"></div>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SECTION 6 — WHY SWYN EXISTS (React Component)
+       ═══════════════════════════════════════════════════════════ -->
+  <div id="why-swyn-root"></div>
+
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SECTION 8 — MILESTONE OVERLAY
+       ═══════════════════════════════════════════════════════════ -->
+  <section id="milestone" style="position: relative; height: 35vh; min-height: 350px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+    <!-- Background Image -->
+    <div style="position: absolute; inset: 0; background-image: url('./milestone-bg.png'); background-size: cover; background-position: center 30%; z-index: 0;"></div>
+    <!-- Dark Gradient Overlay for Legibility -->
+    <div style="position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(8,8,8,0.3) 0%, rgba(8,8,8,0.7) 100%); z-index: 1;"></div>
+    
+    <div class="container fade-in" style="position: relative; z-index: 2; text-align: center;">
+      <h2 style="font-family: var(--font-display); font-size: clamp(1.8rem, 3.5vw, 3rem); font-style: italic; font-weight: 400; line-height: 1.3; color: var(--text-cream); margin: 0; max-width: 900px; margin-inline: auto;">
+        "What got you to this milestone will not get you to the next."
+      </h2>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SECTION 9 — DUAL CTA
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="section section--dark dual-cta" id="hire">
+    <div class="container">
+      <div class="dual-cta__grid fade-in">
+        <!-- Primary — Companies -->
+        <div class="cta-panel cta-panel--primary" id="hire-panel">
+          <span class="eyebrow">For companies</span>
+          <h2 class="cta-panel__headline">Ready for leadership that's already been tested?</h2>
+          <p class="cta-panel__body">Tell us where you are, where you're going, and what's in the way. We'll find the right person for the moment.</p>
+          <button class="btn btn--primary" id="openClientForm">Hire an expert →</button>
+        </div>
+        <!-- Secondary — Experts -->
+        <div class="cta-panel cta-panel--secondary" id="join">
+          <span class="eyebrow">For senior leaders</span>
+          <h2 class="cta-panel__headline">Decades of expertise. Deploy it selectively.</h2>
+          <p class="cta-panel__body">If you've built something significant and want to engage on your own terms — SWYN is where that work happens.</p>
+          <button class="btn btn--ghost" id="openExpertForm">Join as an expert →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SECTION 9 — FOOTER
+       ═══════════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <!-- Huge Branding Area -->
+        <div class="footer__brand">
+          <a href="#" class="footer__brand-link">
+            <img src="./logo.png" alt="SWYN Logo" class="footer__brand-img" />
+            <span class="footer__brand-text">SWYN</span>
+          </a>
+          <p class="footer__brand-tagline">Deploy the minds that built the giants.</p>
+        </div>
+        
+        <!-- Link Columns -->
+        <div class="footer__columns">
+          <div class="footer__col">
+            <span class="footer__col-title">Platform</span>
+            <a href="#what-we-do" class="footer__link">What we do</a>
+            <a href="#our-experts" class="footer__link">Our experts</a>
+            <a href="#how-it-works" class="footer__link">How it works</a>
+            <a href="#hire" class="footer__link">Hire an expert</a>
+          </div>
+          <div class="footer__col">
+            <span class="footer__col-title">Company</span>
+            <a href="#" class="footer__link">About Us</a>
+            <a href="#" class="footer__link">Careers</a>
+            <a href="#" class="footer__link">Contact</a>
+          </div>
+          <div class="footer__col">
+            <span class="footer__col-title">Legal</span>
+            <a href="#" class="footer__link">Privacy Policy</a>
+            <a href="#" class="footer__link">Terms of Service</a>
+            <a href="#" class="footer__link">Cookie Policy</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Bottom Legal Bar -->
+      <div class="footer__bottom">
+        <span>© 2025 SWYN. All rights reserved.</span>
+        <div class="footer__bottom-links">
+          <a href="#">LinkedIn</a>
+          <a href="#">Twitter</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       MODALS — Client Brief & Expert Application
+       ═══════════════════════════════════════════════════════════ -->
+
+  <!-- Client Brief Modal -->
+  <div class="modal" id="clientModal">
+    <div class="modal__backdrop" data-close="clientModal"></div>
+    <div class="modal__content">
+      <button class="modal__close" data-close="clientModal">&times;</button>
+      <span class="eyebrow">For companies</span>
+      <h2 class="modal__title">Tell us what you need</h2>
+      <p class="modal__subtitle">Five minutes around your challenge. We'll take it from here.</p>
+      <form class="form" id="clientForm" action="https://formspree.io/f/placeholder" method="POST">
+        <div class="form__row">
+          <div class="form__group">
+            <label class="form__label" for="c-company">Company name</label>
+            <input class="form__input" type="text" id="c-company" name="company" required />
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="c-name">Your name</label>
+            <input class="form__input" type="text" id="c-name" name="name" required />
+          </div>
+        </div>
+        <div class="form__row">
+          <div class="form__group">
+            <label class="form__label" for="c-role">Your role</label>
+            <input class="form__input" type="text" id="c-role" name="role" required />
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="c-function">Function needed</label>
+            <select class="form__input form__select" id="c-function" name="function" required>
+              <option value="" disabled selected>Select a function</option>
+              <option value="CFO">CFO — Finance</option>
+              <option value="CMO">CMO — Marketing</option>
+              <option value="CTO">CTO — Technology</option>
+              <option value="COO">COO — Operations</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="form__group">
+          <label class="form__label" for="c-challenge">Brief description of your challenge</label>
+          <textarea class="form__input form__textarea" id="c-challenge" name="challenge" rows="4" required></textarea>
+        </div>
+        <div class="form__row">
+          <div class="form__group">
+            <label class="form__label" for="c-email">Email</label>
+            <input class="form__input" type="email" id="c-email" name="email" required />
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="c-phone">Phone</label>
+            <input class="form__input" type="tel" id="c-phone" name="phone" />
+          </div>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Submit brief</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Expert Application Modal -->
+  <div class="modal" id="expertModal">
+    <div class="modal__backdrop" data-close="expertModal"></div>
+    <div class="modal__content">
+      <button class="modal__close" data-close="expertModal">&times;</button>
+      <span class="eyebrow">For senior leaders</span>
+      <h2 class="modal__title">Join the SWYN network</h2>
+      <p class="modal__subtitle">If you've built something significant — let's talk.</p>
+      <form class="form" id="expertForm" action="https://formspree.io/f/placeholder" method="POST">
+        <div class="form__row">
+          <div class="form__group">
+            <label class="form__label" for="e-name">Full name</label>
+            <input class="form__input" type="text" id="e-name" name="name" required />
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="e-email">Email</label>
+            <input class="form__input" type="email" id="e-email" name="email" required />
+          </div>
+        </div>
+        <div class="form__row">
+          <div class="form__group">
+            <label class="form__label" for="e-linkedin">LinkedIn URL</label>
+            <input class="form__input" type="url" id="e-linkedin" name="linkedin" required />
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="e-years">Years of experience</label>
+            <input class="form__input" type="number" id="e-years" name="years" min="10" required />
+          </div>
+        </div>
+        <div class="form__group">
+          <label class="form__label" for="e-function">Primary function</label>
+          <select class="form__input form__select" id="e-function" name="function" required>
+            <option value="" disabled selected>Select your function</option>
+            <option value="CFO">CFO — Finance</option>
+            <option value="CMO">CMO — Marketing</option>
+            <option value="CTO">CTO — Technology</option>
+            <option value="COO">COO — Operations</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Apply to join</button>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="./process-mount.jsx"></script>
+  <script type="module" src="./carousel-mount.jsx"></script>
+  <script type="module" src="./accordion-mount.jsx"></script>
+  <script type="module" src="./why-swyn-mount.jsx"></script>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
