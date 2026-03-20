@@ -1,15 +1,13 @@
 /* ═══════════════════════════════════════════════════════════
    SWYN — Main JavaScript
    Handles: sticky nav, hamburger menu, smooth scroll,
-   modals, scroll-triggered fade-ins
+   scroll-triggered fade-ins
    ═══════════════════════════════════════════════════════════ */
 
 // ── DOM References ──────────────────────────────────────
 const nav = document.getElementById('nav');
 const hamburger = document.getElementById('hamburger');
 const navLinks = document.getElementById('navLinks');
-const clientModal = document.getElementById('clientModal');
-const expertModal = document.getElementById('expertModal');
 
 // ── Sticky Nav ──────────────────────────────────────────
 function handleScroll() {
@@ -47,83 +45,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       const targetPosition = target.getBoundingClientRect().top + window.scrollY - navHeight;
       window.scrollTo({ top: targetPosition, behavior: 'smooth' });
     }
-  });
-});
-
-// ── Modal Management ────────────────────────────────────
-function openModal(modal) {
-  modal.classList.add('modal--open');
-  document.body.classList.add('no-scroll');
-}
-
-function closeModal(modal) {
-  modal.classList.remove('modal--open');
-  document.body.classList.remove('no-scroll');
-}
-
-// Open client form modal
-document.getElementById('openClientForm').addEventListener('click', () => {
-  openModal(clientModal);
-});
-
-// Open expert form modal
-document.getElementById('openExpertForm').addEventListener('click', () => {
-  openModal(expertModal);
-});
-
-// Also open client modal from hero "Tell us what you need" and nav "Hire an expert"
-document.querySelectorAll('a[href="#hire"]').forEach(link => {
-  link.addEventListener('click', (e) => {
-    e.preventDefault();
-    const hireSection = document.getElementById('hire');
-    const navHeight = nav.offsetHeight;
-    const targetPosition = hireSection.getBoundingClientRect().top + window.scrollY - navHeight;
-    window.scrollTo({ top: targetPosition, behavior: 'smooth' });
-  });
-});
-
-// Close modals via backdrop or close button
-document.querySelectorAll('[data-close]').forEach(el => {
-  el.addEventListener('click', () => {
-    const modalId = el.getAttribute('data-close');
-    const modal = document.getElementById(modalId);
-    if (modal) closeModal(modal);
-  });
-});
-
-// Close modal with Escape key
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') {
-    document.querySelectorAll('.modal--open').forEach(modal => {
-      closeModal(modal);
-    });
-  }
-});
-
-// ── Form Submission (prevent default for now) ───────────
-document.querySelectorAll('.form').forEach(form => {
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const formData = new FormData(form);
-    const data = Object.fromEntries(formData.entries());
-    console.log('Form submitted:', data);
-
-    // Show a simple thank you state
-    const modal = form.closest('.modal');
-    const content = modal.querySelector('.modal__content');
-    content.innerHTML = `
-      <div style="text-align: center; padding: 3rem 1rem;">
-        <h2 style="font-family: var(--font-display); font-weight: 700; font-size: 1.75rem; color: var(--text-cream); margin-bottom: 1rem;">
-          Thank you.
-        </h2>
-        <p style="color: var(--text-mid); font-size: 0.9375rem; margin-bottom: 2rem;">
-          We've received your submission. Someone from SWYN will be in touch shortly.
-        </p>
-        <button class="btn btn--ghost" onclick="location.reload()" style="display: inline-flex;">
-          Close
-        </button>
-      </div>
-    `;
   });
 });
 

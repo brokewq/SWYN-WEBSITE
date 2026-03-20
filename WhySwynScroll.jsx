@@ -59,7 +59,7 @@ export default function WhySwynScroll() {
   }, [tokens]);
 
   return (
-    <section ref={containerRef} style={{ position: "relative", height: `${sectionHeightVh}vh`, background: "var(--bg-dark)", width: "100%" }}>
+    <section ref={containerRef} style={{ position: "relative", height: `${sectionHeightVh}vh`, background: "var(--bg-warm)", width: "100%" }}>
       {/* Sticky Container - exactly 100vh to stick perfectly to viewport */}
       <div style={{ 
         position: "sticky", 
@@ -80,7 +80,7 @@ export default function WhySwynScroll() {
         <h2 style={{
           fontFamily: "var(--font-display)",
           fontSize: "clamp(2.5rem, 5vw, 4rem)",
-          color: "var(--text-cream)",
+          color: "var(--text-dark)",
           fontWeight: 700,
           marginBottom: "var(--space-xl)", 
           lineHeight: 1.1,
@@ -97,7 +97,7 @@ export default function WhySwynScroll() {
           fontFamily: "var(--font-display)",
           fontSize: "clamp(1.5rem, 3.5vw, 2.75rem)", // Large prominent typography
           lineHeight: 1.4,
-          color: "var(--text-cream)", 
+          color: "var(--text-dark)", 
           fontWeight: 400
         }}>
           {tokens.map((t, i) => 

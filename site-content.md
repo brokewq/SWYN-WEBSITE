@@ -12,7 +12,7 @@
 # Deploy the minds that built the giants.
 Access India’s most seasoned C-Suite leaders on a fractional, project-based model. We provide the strategic depth of a 20-year veteran without the full-time commitment.
 
-- Tell us what you need
+- Tell us who do you need
 - Join as an expert
 
 ## HOW WE WORK
@@ -53,7 +53,7 @@ We believe great companies are built by great people, but you don't always need 
 ## The process
 **Three steps. No complexity.**
 
-### 01 You tell us what you need
+### 01 You tell us who you need
 Fill a short brief. What function, what stage, what challenge. Five minutes, not five pages.
 
 ### 02 We curate your match

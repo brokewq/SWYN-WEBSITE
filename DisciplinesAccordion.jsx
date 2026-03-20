@@ -131,7 +131,7 @@ export default function DisciplinesAccordion() {
                       style={{
                         fontFamily: "'Playfair Display', serif",
                         fontSize: '0.875rem',
-                        color: '#888',
+                        color: '#696774',
                         minWidth: '2rem',
                       }}
                     >
@@ -147,7 +147,7 @@ export default function DisciplinesAccordion() {
                     >
                       {d.title}
                     </span>
-                    <span style={{ color: '#555', fontSize: '1.25rem' }}>
+                    <span style={{ color: '#696774', fontSize: '1.25rem' }}>
                       {isOpen ? '−' : '+'}
                     </span>
                   </button>
@@ -166,7 +166,7 @@ export default function DisciplinesAccordion() {
                             fontSize: '0.8125rem',
                             letterSpacing: '0.12em',
                             textTransform: 'uppercase',
-                            color: '#555',
+                            color: '#696774',
                             marginBottom: '0.5rem',
                             marginTop: '1rem',
                           }}
@@ -178,7 +178,7 @@ export default function DisciplinesAccordion() {
                             fontFamily: "'Inter', sans-serif",
                             fontSize: '0.9375rem',
                             lineHeight: 1.7,
-                            color: '#333',
+                            color: '#242329',
                             margin: 0,
                             paddingLeft: '1.25rem',
                           }}
@@ -234,7 +234,7 @@ export default function DisciplinesAccordion() {
               style={{
                 flex: isActive ? 2.8 : 1,
                 cursor: isActive ? 'default' : 'pointer',
-                borderRight: i < disciplines.length - 1 ? '1px solid #eaeaea' : 'none',
+                borderRight: i < disciplines.length - 1 ? '1px solid #e8e4dd' : 'none',
                 position: 'relative',
                 overflow: 'hidden',
                 background: 'var(--bg-white)',
@@ -251,14 +251,14 @@ export default function DisciplinesAccordion() {
                     left: 0,
                     width: '2px',
                     height: '100%',
-                    background: '#eaeaea',
+                    background: '#e8e4dd',
                     zIndex: 10,
                   }}
                 >
                   <motion.div
                     style={{
                       width: '100%',
-                      background: '#111',
+                      background: '#F65A26',
                       height: `${progress}%`,
                     }}
                   />
@@ -281,7 +281,7 @@ export default function DisciplinesAccordion() {
                     style={{
                       fontFamily: "'Playfair Display', serif",
                       fontSize: '0.875rem',
-                      color: isActive ? '#888' : '#bbb',
+                      color: isActive ? '#696774' : '#bbb',
                       transition: 'color 0.3s ease',
                       lineHeight: 1,
                     }}
@@ -294,7 +294,7 @@ export default function DisciplinesAccordion() {
                       fontFamily: "'Playfair Display', serif",
                       fontSize: isActive ? 'clamp(2rem, 2.5vw, 2.75rem)' : 'clamp(2rem, 2.5vw, 2.75rem)',
                       fontWeight: 700,
-                      color: isActive ? '#080808' : '#ccc',
+                      color: isActive ? '#242329' : '#ccc',
                       lineHeight: 1,
                       transition: 'color 0.4s ease',
                       whiteSpace: 'nowrap',
@@ -327,7 +327,7 @@ export default function DisciplinesAccordion() {
                           fontWeight: 500,
                           letterSpacing: '0.15em',
                           textTransform: 'uppercase',
-                          color: '#555',
+                          color: '#696774',
                           marginBottom: '0.75rem',
                         }}
                       >
@@ -343,7 +343,7 @@ export default function DisciplinesAccordion() {
                           fontFamily: "'Inter', sans-serif",
                           fontSize: '1rem',
                           lineHeight: 1.6,
-                          color: '#333',
+                          color: '#242329',
                           maxWidth: '420px',
                           margin: 0,
                           paddingLeft: '1.25rem',

@@ -52,7 +52,7 @@ export default function ProcessTimeline() {
             top: '0',
             bottom: '0',
             width: '1px',
-            background: '#eaeaea',
+            background: '#e8e4dd',
             transform: 'translateX(-50%)',
             zIndex: 1 // Behind the content but visible
           }}>
@@ -65,7 +65,7 @@ export default function ProcessTimeline() {
                 width: '12px',
                 height: '12px',
                 borderRadius: '50%',
-                background: 'var(--bg-dark)', // Solid black circle
+                background: '#F65A26',
                 x: '-50%',
                 y: '-50%', // Centered on its vertical coordinate
                 zIndex: 2
@@ -100,7 +100,7 @@ export default function ProcessTimeline() {
                   <span style={{ 
                     fontFamily: "'Playfair Display', serif", 
                     fontSize: '1rem', 
-                    color: '#888' 
+                    color: '#f3db5f' 
                   }}>
                     {step.number}
                   </span>
@@ -116,7 +116,7 @@ export default function ProcessTimeline() {
                   <p style={{
                     fontFamily: "'Inter', sans-serif",
                     fontSize: '1rem',
-                    color: '#555',
+                    color: '#696774',
                     lineHeight: 1.6,
                     margin: 0
                   }}>

@@ -58,7 +58,7 @@ export default function LogoCarousel() {
           fontSize: '0.875rem',
           letterSpacing: '0.15em',
           textTransform: 'uppercase',
-          color: '#888',
+          color: '#696774',
           marginBottom: '3rem',
           fontWeight: 500
         }}>

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SWYN</title>
   <meta name="description" content="" />
-  <link rel="icon" type="image/png" href="./logo.png" />
+  <link rel="icon" type="image/png" href="./reallogo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -19,15 +19,18 @@
   <nav class="nav" id="nav">
     <div class="nav__inner">
       <a href="#" class="nav__logo">
-        <img src="./logo.png" alt="SWYN Logo" class="nav__logo-img" />
+        <img src="./reallogo.png" alt="SWYN Logo" class="nav__logo-img" />
         SWYN
       </a>
       <div class="nav__links" id="navLinks">
-        <a href="#what-we-do" class="nav__link">What we do</a>
-        <a href="#our-experts" class="nav__link">Our experts</a>
-        <a href="#how-it-works" class="nav__link">How it works</a>
+        <a href="#what-we-do" class="nav__link">How we work</a>
+        <a href="#disciplines-root" class="nav__link">Our capabilities</a>
+        <a href="#process-root" class="nav__link">How it works</a>
       </div>
-      <a href="#hire" class="nav__cta">Hire an expert</a>
+      <a href="./client-brief.html" class="nav__cta">
+        <span>Find a CXO</span>
+        <span class="nav__cta-arrow" aria-hidden="true">→</span>
+      </a>
       <button class="nav__hamburger" id="hamburger" aria-label="Menu">
         <span></span>
         <span></span>
@@ -53,8 +56,14 @@
         Access India’s most seasoned C-Suite leaders on a fractional, project-based model. We provide the strategic depth of a 20-year veteran without the full-time commitment.
       </p>
       <div class="hero__ctas">
-        <a href="#hire" class="btn btn--primary">Tell us what you need</a>
-        <a href="#join" class="btn btn--ghost">Join as an expert</a>
+        <a href="./client-brief.html" class="btn btn--primary hero__btn hero__btn--primary">
+          <span>Tell us who do you need</span>
+          <span class="hero__btn-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="./expert-apply.html" class="btn btn--ghost hero__btn hero__btn--ghost">
+          <span>Apply as an expert</span>
+          <span class="hero__btn-arrow hero__btn-arrow--ghost" aria-hidden="true">→</span>
+        </a>
       </div>
     </div>
   </section>
@@ -121,7 +130,7 @@
     <!-- Background Image -->
     <div style="position: absolute; inset: 0; background-image: url('./milestone-bg.png'); background-size: cover; background-position: center 30%; z-index: 0;"></div>
     <!-- Dark Gradient Overlay for Legibility -->
-    <div style="position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(8,8,8,0.3) 0%, rgba(8,8,8,0.7) 100%); z-index: 1;"></div>
+    <div style="position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(19,19,22,0.3) 0%, rgba(19,19,22,0.7) 100%); z-index: 1;"></div>
     
     <div class="container fade-in" style="position: relative; z-index: 2; text-align: center;">
       <h2 style="font-family: var(--font-display); font-size: clamp(1.8rem, 3.5vw, 3rem); font-style: italic; font-weight: 400; line-height: 1.3; color: var(--text-cream); margin: 0; max-width: 900px; margin-inline: auto;">
@@ -135,20 +144,38 @@
        ═══════════════════════════════════════════════════════════ -->
   <section class="section section--dark dual-cta" id="hire">
     <div class="container">
-      <div class="dual-cta__grid fade-in">
-        <!-- Primary — Companies -->
-        <div class="cta-panel cta-panel--primary" id="hire-panel">
-          <span class="eyebrow">For companies</span>
-          <h2 class="cta-panel__headline">Ready for leadership that's already been tested?</h2>
-          <p class="cta-panel__body">Tell us where you are, where you're going, and what's in the way. We'll find the right person for the moment.</p>
-          <button class="btn btn--primary" id="openClientForm">Hire an expert →</button>
+      <div class="dual-cta__stack fade-in">
+        <div class="cta-panel cta-panel--primary cta-panel--lead" id="hire-panel">
+          <div class="cta-panel__main">
+            <span class="eyebrow cta-panel__eyebrow">For companies</span>
+            <h2 class="cta-panel__headline cta-panel__headline--lead">Need the right leader?</h2>
+            <p class="cta-panel__body cta-panel__body--lead">Tell us the role you need, where the business is now, and what needs solving. We’ll come back with the right operator.</p>
+            <a class="btn btn--primary cta-panel__lead-button" href="./client-brief.html">Tell us who do you need →</a>
+          </div>
+          <div class="cta-panel__visual" aria-hidden="true">
+            <div class="cta-panel__visual-ring cta-panel__visual-ring--outer"></div>
+            <div class="cta-panel__visual-ring cta-panel__visual-ring--middle"></div>
+            <div class="cta-panel__visual-ring cta-panel__visual-ring--inner"></div>
+            <span class="cta-panel__visual-node cta-panel__visual-node--core"></span>
+            <span class="cta-panel__visual-node cta-panel__visual-node--one"></span>
+            <span class="cta-panel__visual-node cta-panel__visual-node--two"></span>
+            <span class="cta-panel__visual-node cta-panel__visual-node--three"></span>
+            <span class="cta-panel__visual-node cta-panel__visual-node--four"></span>
+          </div>
         </div>
-        <!-- Secondary — Experts -->
-        <div class="cta-panel cta-panel--secondary" id="join">
-          <span class="eyebrow">For senior leaders</span>
-          <h2 class="cta-panel__headline">Decades of expertise. Deploy it selectively.</h2>
-          <p class="cta-panel__body">If you've built something significant and want to engage on your own terms — SWYN is where that work happens.</p>
-          <button class="btn btn--ghost" id="openExpertForm">Join as an expert →</button>
+
+        <div class="cta-panel cta-panel--secondary cta-panel--compact" id="join">
+          <div>
+            <span class="eyebrow eyebrow--dark">For senior leaders</span>
+            <h3 class="cta-panel__headline cta-panel__headline--compact">Prefer to work with us as an expert?</h3>
+            <p class="cta-panel__body cta-panel__body--compact">Join the bench for selective advisory and fractional mandates.</p>
+            <div class="cta-panel__tags" aria-label="Engagement types">
+              <span>Advisory</span>
+              <span>Fractional</span>
+              <span>Project-based</span>
+            </div>
+          </div>
+          <a class="btn btn--ghost" href="./expert-apply.html">Apply as an expert →</a>
         </div>
       </div>
     </div>
@@ -163,7 +190,7 @@
         <!-- Huge Branding Area -->
         <div class="footer__brand">
           <a href="#" class="footer__brand-link">
-            <img src="./logo.png" alt="SWYN Logo" class="footer__brand-img" />
+            <img src="./reallogo.png" alt="SWYN Logo" class="footer__brand-img" />
             <span class="footer__brand-text">SWYN</span>
           </a>
           <p class="footer__brand-tagline">Deploy the minds that built the giants.</p>
@@ -173,15 +200,15 @@
         <div class="footer__columns">
           <div class="footer__col">
             <span class="footer__col-title">Platform</span>
-            <a href="#what-we-do" class="footer__link">What we do</a>
-            <a href="#our-experts" class="footer__link">Our experts</a>
-            <a href="#how-it-works" class="footer__link">How it works</a>
-            <a href="#hire" class="footer__link">Hire an expert</a>
+            <a href="#what-we-do" class="footer__link">How we work</a>
+            <a href="#disciplines-root" class="footer__link">Our capabilities</a>
+            <a href="#process-root" class="footer__link">How it works</a>
+            <a href="./client-brief.html" class="footer__link">Find a CXO</a>
           </div>
           <div class="footer__col">
             <span class="footer__col-title">Company</span>
-            <a href="#" class="footer__link">About Us</a>
-            <a href="#" class="footer__link">Careers</a>
+            <a href="./about.html" class="footer__link">About Us</a>
+            <a href="./careers.html" class="footer__link">Careers</a>
             <a href="#" class="footer__link">Contact</a>
           </div>
           <div class="footer__col">
@@ -197,116 +224,11 @@
       <div class="footer__bottom">
         <span>© 2025 SWYN. All rights reserved.</span>
         <div class="footer__bottom-links">
-          <a href="#">LinkedIn</a>
-          <a href="#">Twitter</a>
+          <a href="https://www.linkedin.com/company/skillswhichyouneed/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </div>
       </div>
     </div>
   </footer>
-
-  <!-- ═══════════════════════════════════════════════════════════
-       MODALS — Client Brief & Expert Application
-       ═══════════════════════════════════════════════════════════ -->
-
-  <!-- Client Brief Modal -->
-  <div class="modal" id="clientModal">
-    <div class="modal__backdrop" data-close="clientModal"></div>
-    <div class="modal__content">
-      <button class="modal__close" data-close="clientModal">&times;</button>
-      <span class="eyebrow">For companies</span>
-      <h2 class="modal__title">Tell us what you need</h2>
-      <p class="modal__subtitle">Five minutes around your challenge. We'll take it from here.</p>
-      <form class="form" id="clientForm" action="https://formspree.io/f/placeholder" method="POST">
-        <div class="form__row">
-          <div class="form__group">
-            <label class="form__label" for="c-company">Company name</label>
-            <input class="form__input" type="text" id="c-company" name="company" required />
-          </div>
-          <div class="form__group">
-            <label class="form__label" for="c-name">Your name</label>
-            <input class="form__input" type="text" id="c-name" name="name" required />
-          </div>
-        </div>
-        <div class="form__row">
-          <div class="form__group">
-            <label class="form__label" for="c-role">Your role</label>
-            <input class="form__input" type="text" id="c-role" name="role" required />
-          </div>
-          <div class="form__group">
-            <label class="form__label" for="c-function">Function needed</label>
-            <select class="form__input form__select" id="c-function" name="function" required>
-              <option value="" disabled selected>Select a function</option>
-              <option value="CFO">CFO — Finance</option>
-              <option value="CMO">CMO — Marketing</option>
-              <option value="CTO">CTO — Technology</option>
-              <option value="COO">COO — Operations</option>
-              <option value="Other">Other</option>
-            </select>
-          </div>
-        </div>
-        <div class="form__group">
-          <label class="form__label" for="c-challenge">Brief description of your challenge</label>
-          <textarea class="form__input form__textarea" id="c-challenge" name="challenge" rows="4" required></textarea>
-        </div>
-        <div class="form__row">
-          <div class="form__group">
-            <label class="form__label" for="c-email">Email</label>
-            <input class="form__input" type="email" id="c-email" name="email" required />
-          </div>
-          <div class="form__group">
-            <label class="form__label" for="c-phone">Phone</label>
-            <input class="form__input" type="tel" id="c-phone" name="phone" />
-          </div>
-        </div>
-        <button type="submit" class="btn btn--primary btn--full">Submit brief</button>
-      </form>
-    </div>
-  </div>
-
-  <!-- Expert Application Modal -->
-  <div class="modal" id="expertModal">
-    <div class="modal__backdrop" data-close="expertModal"></div>
-    <div class="modal__content">
-      <button class="modal__close" data-close="expertModal">&times;</button>
-      <span class="eyebrow">For senior leaders</span>
-      <h2 class="modal__title">Join the SWYN network</h2>
-      <p class="modal__subtitle">If you've built something significant — let's talk.</p>
-      <form class="form" id="expertForm" action="https://formspree.io/f/placeholder" method="POST">
-        <div class="form__row">
-          <div class="form__group">
-            <label class="form__label" for="e-name">Full name</label>
-            <input class="form__input" type="text" id="e-name" name="name" required />
-          </div>
-          <div class="form__group">
-            <label class="form__label" for="e-email">Email</label>
-            <input class="form__input" type="email" id="e-email" name="email" required />
-          </div>
-        </div>
-        <div class="form__row">
-          <div class="form__group">
-            <label class="form__label" for="e-linkedin">LinkedIn URL</label>
-            <input class="form__input" type="url" id="e-linkedin" name="linkedin" required />
-          </div>
-          <div class="form__group">
-            <label class="form__label" for="e-years">Years of experience</label>
-            <input class="form__input" type="number" id="e-years" name="years" min="10" required />
-          </div>
-        </div>
-        <div class="form__group">
-          <label class="form__label" for="e-function">Primary function</label>
-          <select class="form__input form__select" id="e-function" name="function" required>
-            <option value="" disabled selected>Select your function</option>
-            <option value="CFO">CFO — Finance</option>
-            <option value="CMO">CMO — Marketing</option>
-            <option value="CTO">CTO — Technology</option>
-            <option value="COO">COO — Operations</option>
-            <option value="Other">Other</option>
-          </select>
-        </div>
-        <button type="submit" class="btn btn--primary btn--full">Apply to join</button>
-      </form>
-    </div>
-  </div>
 
   <script type="module" src="./process-mount.jsx"></script>
   <script type="module" src="./carousel-mount.jsx"></script>
